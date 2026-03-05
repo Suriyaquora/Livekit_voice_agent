@@ -1,0 +1,14 @@
+[project]
+name = "livekit-voice-agent"
+version = "1.0.0"
+description = "Beginner-friendly LiveKit voice agent using OpenAI"
+requires-python = ">=3.11"
+
+dependencies = [
+    "livekit-agents[openai,silero]>=1.0.0",
+    "python-dotenv>=1.0.0",
+    "httpx>=0.27.0",
+]
+
+[tool.uv]
+dev-dependencies = []
